@@ -1,7 +1,7 @@
 # Auto Accepting Queue's
 
 ## Accepts Queue When AFK (no cheating at all):
-### Built Setup Wizard (Whats in the build currently) 
+### Installer
 ### https://drive.google.com/open?id=1wqvVUGa51G9iMvd2ur8x9JYcA4bNR4VR
 
 # Settings (Located In Properties Screen):
@@ -20,5 +20,3 @@
 ### Check for Queue Pop - Sets how often a timer will run while the league launcher is running (currently does not matter if you are in the queue or not).
 ### Show Application Vision - This allows for paint to open up at the queue time interval to make it easier to adjust the % at which the OCR is watching.
 ### Allow Launcher to Minimize - This will force the league of legends client to never be minimized, the way this is written it will take a print screen and use OCR (Optic Character Recognition) to check a certain part of the screen if the queue has popped.
-
-
